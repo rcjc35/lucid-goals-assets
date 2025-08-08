@@ -1,0 +1,15 @@
+{
+  "primaryGradient": [
+    "#6A11CB",
+    "#2575FC"
+  ],
+  "secondaryGradient": [
+    "#FF4E50",
+    "#F9D423"
+  ],
+  "accentGreen": "#00C48C",
+  "background": {
+    "dark": "#0B0E14",
+    "light": "#F7F8FA"
+  }
+}
